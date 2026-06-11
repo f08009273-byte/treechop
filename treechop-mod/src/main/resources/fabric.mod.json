@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "treechop",
+  "version": "1.0.0",
+  "name": "TreeChop",
+  "description": "Automatically fells entire trees when you break the bottom log with an axe.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.treechop.TreeChopMod"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
